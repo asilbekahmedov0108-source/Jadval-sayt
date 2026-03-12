@@ -1,0 +1,31 @@
+
+.container{
+    width: 300px;
+    height: 200px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    border: 2px solid gray;
+    box-shadow: 2px 2px 5px gray, -2px -2px 5px gray;
+    margin: 10px;
+
+}
+
+.kun{
+    text-align: center;
+    border-bottom: 2px solid gray;
+    padding: 10px;
+    font-weight: 900;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.dars_va_soat{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px dashed gray;
+}
+
+.ota-konteyner{
+    display: flex;
+    flex-wrap: wrap;
+}
